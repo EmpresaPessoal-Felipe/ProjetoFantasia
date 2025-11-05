@@ -2,18 +2,18 @@
 const bannerItems =[
 {
     imagem:"./src/assets/img/vamp.webp",
-    titulo: "Em Alta: Poesia acústica 17",
+    titulo: "Inspire-se nos melhores filmes",
     descricao: "Pineapple StormTV"
 },
 {
     imagem:"./src/assets/img/zumbi2.jpg",
-    titulo: "Em Alta: Álbum Molho(Ao Vivo)",
+    titulo: "Inspire-se nos melhores filmes",
     descricao: "Grupo menos é mais"
 },
 
 {
     imagem:"./src/assets/img/it.jpeg",
-    titulo: "Em Alta: Barcelona",
+    titulo: "Inspire-se nos melhores filmes",
     descricao: "Pk, L7NNON"
 }
 

@@ -23,15 +23,18 @@ body{
     height: 40px;
     font-weight: bold;
     font-size: 20px;
+    margin-top: 10px;
 }
 
-.nav-menu li{
-    margin-left: 20px;
+.nav-menu li a{
+    text-decoration: none;
+    margin-left: 20x;
     margin-right: 20px;
-    margin-top: 5px;
+    cursor: pointer;
+    color: #55ff12;
 }
 
-.nav-menu li:hover{
+.nav-menu li a:hover{
     transform: scale(1.05);
     color:rgb(71, 197, 46); 
     font-weight: 700;
@@ -84,7 +87,7 @@ body{
 .banner-titulo {
     font-size: 3em;
     margin-bottom: 20px;
-    color: rgb(146, 18, 18);
+    color: rgb(235, 235, 235);
 }
 
 .banner-descricao {
@@ -99,6 +102,11 @@ body{
     color: #fff;
     border: none;
     margin: 0 10px;
+}
+.banner-btn a{
+    color: #fff;
+    font-weight: bold;
+    text-decoration: none;
 }
 
 .banner-btn:hover {

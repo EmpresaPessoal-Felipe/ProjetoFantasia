@@ -6,8 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./src/css/estilo.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Elms+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Elms+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
     <title>Fantasia</title>
 </head>
 
@@ -15,10 +16,10 @@
     <header class="header">
         <nav class="navbar">
             <ul class="nav-menu">
-                <li href="#">Home</li>
-                <li href="sobre">Sobre</li>
-                <li href="fantasia">Fantasia</li>
-                <li href="login">Login</li>
+                <li><a href="#">Home</a></li>
+                <li><a href="">Sobre</a></li>
+                <li><a href="#fantasias-main">Fantasias</a></li>
+                <li><a href="#" id="login">LOGIN</a></li>
             </ul>
         </nav>
     </header>
@@ -28,11 +29,11 @@
             <div class="banner-overlay"></div>
             <div class="banner-conteudo">
                 <h1 class="banner-titulo">Nome da fantasia</h1>
-                <button class="banner-btn">Comprar</button>
+                <button class="banner-btn"><a href="#fantasias-main">Comprar</a></button>
             </div>
         </section>
 
-        <h2 class="titulo-fantasias">Fantasias</h2>
+        <h2 class="titulo-fantasias" id="fantasias-main">Fantasias</h2>
         <section class="fantasias">
             <div class="banner-fantasia">
                 <img src="./src/assets/img/zumbi.jpg" alt="zumbi">
@@ -73,7 +74,10 @@
         </section>
     </main>
 
-        <script src="./src/js/script.js"></script>
+    <script src="./src/js/script.js"></script>
+    <script src="/src/js/login.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
 </body>
 
 </html>
