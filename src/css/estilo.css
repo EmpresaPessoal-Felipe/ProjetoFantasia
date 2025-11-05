@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Elms Sans", sans-serif;
+    background-color: black;
+}
+
+.header{
+    background-color: rgba(122, 42, 42, 0.5);
+    padding: 3px;
+}
+
+.nav-menu{
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    color: chartreuse;
+    height: 40px;
+}
+
+.nav-menu li{
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-top: 5px;
+}
+
+.nav-menu li:hover{
+    transform: scale(1.05);
+    color:rgb(71, 197, 46); 
+    font-weight: 700;
+}
+
+.banner {
+    object-fit: cover;
+    background-size: cover;
+    height: 600px;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    transition: background-image 1s ease-in-out;
+}
+
+.banner-conteudo {
+    width: 600px;
+    position: relative;
+    z-index: 2;
+}
+
+.banner-titulo {
+    font-size: 3em;
+    margin-bottom: 20px;
+    color: rgb(146, 18, 18);
+}
+
+.banner-titulo {
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+.banner-descricao {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+.banner-btn {
+    background: #e50914;
+    padding: 10px 30px;
+    border-radius: 20px;
+    color: #fff;
+    border: none;
+    margin: 0 10px;
+}
+
+.banner-btn:hover {
+    box-shadow: 5px 5px 8px black;
+    transition: 0.5s;
+    transform: scale(110%);
+}
+
+.titulo-fantasias{
+    color: #ffffff;
+    font-size: 50px;
+    text-align: center;
+}
+
+.fantasias{
+    margin: 40px 70px 80px 80px;
+    display: grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:100px;
+    justify-content: center;
+    flex-wrap: wrap
+}
+
+.banner-fantasia{
+    background-color: #1A1D1F;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.2s ease-in-out;
+    cursor: pointer;
+    position: relative;
+    width:200px;
+}
+
+.banner-fantasia img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    
+}
