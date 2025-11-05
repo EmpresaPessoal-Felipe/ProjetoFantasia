@@ -2,6 +2,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    scroll-behavior: smooth;
 }
 
 body{
@@ -49,21 +50,41 @@ body{
     transition: background-image 1s ease-in-out;
 }
 
+.banner-overlay {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.1);
+    z-index: 1;
+}
+
+/* pseudo elemento */
+.banner::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+
+}
+
 .banner-conteudo {
     width: 600px;
     position: relative;
     z-index: 2;
 }
 
-.banner-titulo {
-    font-size: 3em;
-    margin-bottom: 20px;
-    color: rgb(146, 18, 18);
-}
 
 .banner-titulo {
     font-size: 3em;
     margin-bottom: 20px;
+    color: rgb(146, 18, 18);
 }
 
 .banner-descricao {
