@@ -28,7 +28,7 @@ const elementoDescricao = document.querySelector(".banner-descricao");
 
 // FUNÇÃO PARA O SLIDESHOW
 
-function slideShow(){
+function slideShow()
     // ALTERA A IMAGEM DE FUNDO DO BANNER
     // ``- template strings ou string literais forma de concatenar
     elementoBanner.style.backgroundImage = `url(${bannerItems[i].imagem})`;
