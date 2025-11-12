@@ -1,19 +1,19 @@
 //ARRAY DE OBJETOS COM AS IMAGENS E INFORMAÇÕES DO BANNER
 const bannerItems =[
 {
-    imagem:"./src/assets/img/vamp.webp",
-    titulo: "Inspire-se nos melhores filmes",
+    imagem:"./src/assets/img/banner1.png",
+    titulo: "Inspire-se nos melhores heróis",
     descricao: "Pineapple StormTV"
 },
 {
-    imagem:"./src/assets/img/zumbi2.jpg",
-    titulo: "Inspire-se nos melhores filmes",
+    imagem:"./src/assets/img/banner2.jpg",
+    titulo: "Inspire-se nos melhores heróis",
     descricao: "Grupo menos é mais"
 },
 
 {
-    imagem:"./src/assets/img/it.jpeg",
-    titulo: "Inspire-se nos melhores filmes",
+    imagem:"./src/assets/img/banner3.jpg",
+    titulo: "Inspire-se nos melhores heróis",
     descricao: "Pk, L7NNON"
 }
 

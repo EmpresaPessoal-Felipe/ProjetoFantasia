@@ -7,11 +7,11 @@
 
 body{
     font-family: "Elms Sans", sans-serif;
-    background-color: black;
+    background-color:orangered;
 }
 
 .header{
-    background-color: rgba(122, 42, 42, 0.5);
+    background-color: orangered;
     padding: 3px;
 }
 
@@ -19,7 +19,7 @@ body{
     display: flex;
     justify-content: space-between;
     list-style: none;
-    color: #55ff12;
+    color: #000000;
     height: 40px;
     font-weight: bold;
     font-size: 20px;
@@ -31,12 +31,12 @@ body{
     margin-left: 20x;
     margin-right: 20px;
     cursor: pointer;
-    color: #55ff12;
+    color: #ffffff;
 }
 
 .nav-menu li a:hover{
     transform: scale(1.05);
-    color:rgb(71, 197, 46); 
+    color:rgb(38, 255, 0); 
     font-weight: 700;
 }
 
@@ -115,6 +115,14 @@ body{
     transform: scale(110%);
 }
 
+.sobre{
+    color: #fff;
+    text-align: center;
+    margin: 20px 20px;
+    border: 2px solid rgba(0, 0, 0, 0.5);
+    border-radius: 20px;
+    font-size: 20px;
+}
 .titulo-fantasias{
     color: #ffffff;
     font-size: 50px;
@@ -131,7 +139,7 @@ body{
 }
 
 .banner-fantasia{
-    background-color: #680d0d;
+    background-color: #2b3b46;
     border-radius: 8px;
     overflow: hidden;
     transition: transform 0.2s ease-in-out;
